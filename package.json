@@ -1,22 +1,16 @@
 {
-  "name": "hotel-mahamrityunjay-app",
-  "version": "0.1.0",
+  "name": "hotel-mahamrityunjay-mern",
+  "version": "1.0.0",
   "private": true,
+  "description": "Hotel Mahamrityunjay, Ujjain — Production MERN Stack Booking Platform",
   "scripts": {
-    "dev": "next dev",
-    "build": "next build",
-    "start": "next start",
-    "lint": "eslint"
-  },
-  "dependencies": {
-    "next": "16.4.6",
-    "react": "19.3.0",
-    "react-dom": "19.3.0"
-  },
-  "devDependencies": {
-    "@tailwindcss/turbopack": "4.3.3",
-    "eslint": "^9",
-    "eslint-config-next": "16.4.6",
-    "tailwindcss": "4.3.3"
+    "install:all": "npm --prefix server install && npm --prefix client install",
+    "dev:server": "npm --prefix server run dev",
+    "dev:client": "npm --prefix client run dev",
+    "start:server": "npm --prefix server start",
+    "build": "npm --prefix client run build",
+    "seed:admin": "npm --prefix server run seed:admin",
+    "test": "npm --prefix server test",
+    "lint": "npm --prefix server run lint && npm --prefix client run lint"
   }
 }
